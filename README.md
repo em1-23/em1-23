@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,nodejs,bootstrap,tailwind,html,css,sqlite,github,vscode,figma,canva&perline=8" />
+  <img src="https://skillicons.dev/icons?i=js,react,nodejs,html,css,sqlite,github,vscode,figma&perline=8" />
 </p>
 
 <p align="center">
