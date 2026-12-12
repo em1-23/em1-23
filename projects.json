@@ -41,8 +41,7 @@
     "Gym-NOX-Projects": {
       "rank": 9,
       "description": "Gym platform concept: workout programs, a plan-request form and a SQLite schema.",
-      "stack": "React + Tailwind",
-      "demo": "https://gymproject-mu.vercel.app"
+      "stack": "React + Tailwind"
     },
     "BetteyCookies": {
       "rank": 10,
