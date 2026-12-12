@@ -36,7 +36,7 @@ Every public repository is listed here, curated work first. The table is generat
 | [N-Commerse](https://github.com/em1-23/N-Commerse) | E-commerce demo with Firebase auth, a Redux Toolkit cart, Stripe sandbox checkout and an admin dashboard. | React + Firebase + Stripe | - | Dec 2026 |
 | [NOX-Films](https://github.com/em1-23/NOX-Films) | Film browsing interface: card grid, search and detail view over a data array. | React + Vite | - | Dec 2026 |
 | [CallOf](https://github.com/em1-23/CallOf) | Call of Duty character gallery: data-driven cards, custom fonts and artwork. | React + Vite | - | Dec 2026 |
-| [Gym-NOX-Projects](https://github.com/em1-23/Gym-NOX-Projects) | Gym platform concept: workout programs, a plan-request form and a SQLite schema. | React + Tailwind | [Live]( ) | Jun 2026 |
+| [Gym-NOX-Projects](https://github.com/em1-23/Gym-NOX-Projects) | Gym platform concept: workout programs, a plan-request form and a SQLite schema. | React + Tailwind | - | Jun 2026 |
 | [BetteyCookies](https://github.com/em1-23/BetteyCookies) | Arabic home-bakery landing page: menu, gallery and WhatsApp ordering. | HTML + CSS | - | Dec 2026 |
 | [TheNOx](https://github.com/em1-23/TheNOx) | Arabic and English portfolio: animated hero, SVG tech icons and a contact section. | React + Vite | [Live](https://the-n-ox.vercel.app/) | Sep 2026 |
 | [SecoundPortofilio](https://github.com/em1-23/SecoundPortofilio) | Earlier portfolio build with routing and an EmailJS contact form. | React + Vite | [Live](https://portofilio-nox15.vercel.app) | Aug 2026 |
