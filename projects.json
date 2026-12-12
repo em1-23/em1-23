@@ -1,1 +1,129 @@
-
+{
+  "_comment": "Curated entries for the README project table. Anything here wins over what GitHub returns. New repos do not need an entry: the script falls back to the repo's GitHub description, language and homepage. 'rank' moves a project up the table (lower first); omit it and the repo sorts by last push. 'hide' keeps a repo out of the table.",
+  "repos": {
+    "NOXS-Profile": {
+      "rank": 1,
+      "description": "My portfolio site: intro, about, selected work and contact.",
+      "stack": "React + Vite",
+      "demo": "https://noxprofile.vercel.app/"
+    },
+    "Nox-Company-System": {
+      "rank": 3,
+      "description": "Single-page company profile site built as a set of React sections.",
+      "stack": "React + Vite",
+      "demo": "https://noxcompanies.melngar650.workers.dev/"
+    },
+    "Sanad": {
+      "rank": 4,
+      "description": "Student records platform: React frontend on an Express and SQLite backend with roles, sessions and tests.",
+      "stack": "React + Express + SQLite"
+    },
+    "Ultron_NOxVersion": {
+      "rank": 5,
+      "description": "Local AI assistant running on Ollama, with a FastAPI backend, plugin loader and vision settings.",
+      "stack": "Python + FastAPI"
+    },
+    "N-Commerse": {
+      "rank": 6,
+      "description": "E-commerce demo with Firebase auth, a Redux Toolkit cart, Stripe sandbox checkout and an admin dashboard.",
+      "stack": "React + Firebase + Stripe"
+    },
+    "NOX-Films": {
+      "rank": 7,
+      "description": "Film browsing interface: card grid, search and detail view over a data array.",
+      "stack": "React + Vite"
+    },
+    "CallOf": {
+      "rank": 8,
+      "description": "Call of Duty character gallery: data-driven cards, custom fonts and artwork.",
+      "stack": "React + Vite"
+    },
+    "Gym-NOX-Projects": {
+      "rank": 9,
+      "description": "Gym platform concept: workout programs, a plan-request form and a SQLite schema.",
+      "stack": "React + Tailwind",
+      "demo": "https://gymproject-mu.vercel.app"
+    },
+    "BetteyCookies": {
+      "rank": 10,
+      "description": "Arabic home-bakery landing page: menu, gallery and WhatsApp ordering.",
+      "stack": "HTML + CSS"
+    },
+    "TheNOx": {
+      "rank": 11,
+      "description": "Arabic and English portfolio: animated hero, SVG tech icons and a contact section.",
+      "stack": "React + Vite",
+      "demo": "https://the-n-ox.vercel.app/"
+    },
+    "SecoundPortofilio": {
+      "rank": 12,
+      "description": "Earlier portfolio build with routing and an EmailJS contact form.",
+      "stack": "React + Vite",
+      "demo": "https://portofilio-nox15.vercel.app"
+    },
+    "Nox-Whiteboard": {
+      "rank": 13,
+      "description": "Whiteboard app in progress: React shell, slide-out panel and canvas page.",
+      "stack": "React + Vite"
+    },
+    "Clash-Of-Clans": {
+      "rank": 14,
+      "description": "Clash of Clans fan page: town hall artwork, logo set and CSS layout.",
+      "stack": "HTML + CSS"
+    },
+    "Infinity-Platform-Profilio": {
+      "rank": 15,
+      "description": "Portfolio concept built around a fictional JARVIS-style assistant.",
+      "stack": "React + Vite"
+    },
+    "Portofilio": {
+      "rank": 16,
+      "description": "Minimal TypeScript React portfolio.",
+      "stack": "React + TypeScript",
+      "demo": ""
+    },
+    "Profilio2": {
+      "rank": 17,
+      "description": "First static portfolio: a single HTML page with its stylesheet.",
+      "stack": "HTML + CSS"
+    },
+    "Boyka-Project": {
+      "rank": 18,
+      "description": "Single-page tribute site with photo and video assets.",
+      "stack": "HTML + CSS"
+    },
+    "Scrollbar-Animation": {
+      "rank": 19,
+      "description": "Two-file CSS scrollbar animation demo.",
+      "stack": "HTML + CSS"
+    },
+    "Potofilio-Styles": {
+      "rank": 20,
+      "description": "Portfolio styling experiment still sitting on the Vite starter template.",
+      "stack": "React + CSS"
+    },
+    "Lawyer_2": {
+      "rank": 21,
+      "description": "Untouched Vite and React starter with no project code.",
+      "stack": "React + Vite"
+    },
+    "Films-Data": {
+      "rank": 23,
+      "description": "Film posters and cast photographs with no code.",
+      "stack": "Images"
+    },
+    "RE": {
+      "rank": 24,
+      "description": "Empty repository.",
+      "stack": "-"
+    },
+    "em1-23": {
+      "hide": true,
+      "_why": "This is the profile repository itself."
+    },
+    "Lawyer_ReadMe": {
+      "_why": "Not a project, so it stays out of the table.",
+      "hide": true
+    }
+  }
+}
