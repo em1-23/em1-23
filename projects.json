@@ -2,8 +2,8 @@
   "_comment": "Curated entries for the README project table. Anything here wins over what GitHub returns. New repos do not need an entry: the script falls back to the repo's GitHub description, language and homepage. 'rank' moves a project up the table (lower first); omit it and the repo sorts by last push. 'hide' keeps a repo out of the table.",
   "repos": {
     "NOXS-Profile": {
-      "rank": 1,
-      "description": "My portfolio site: intro, about, selected work and contact.",
+      "rank": 2,
+      "description": "Earlier portfolio build: intro, about, selected work and contact.",
       "stack": "React + Vite",
       "demo": "https://noxprofile.vercel.app/"
     },
@@ -49,8 +49,8 @@
       "stack": "HTML + CSS"
     },
     "TheNOx": {
-      "rank": 11,
-      "description": "Arabic and English portfolio: animated hero, SVG tech icons and a contact section.",
+      "rank": 1,
+      "description": "My portfolio site: Arabic and English, animated hero, project cards and contact.",
       "stack": "React + Vite",
       "demo": "https://the-n-ox.vercel.app/"
     },
